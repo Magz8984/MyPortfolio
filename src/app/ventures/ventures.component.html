@@ -1,0 +1,30 @@
+<section class="ventures" id="ventures">
+  <h3>Ventures</h3>
+
+  <ul class="list">
+    <li *ngFor="let v of ventures">
+      <div class="who">
+        <span class="mark">
+          <img *ngIf="v.logo; else initial" [src]="v.logo" [alt]="v.name + ' logo'">
+          <ng-template #initial>{{ v.name.charAt(0) }}</ng-template>
+        </span>
+        <div>
+          <p class="name">{{ v.role }} at <strong>{{ v.name }}</strong></p>
+          <p class="years">{{ v.years }}</p>
+        </div>
+      </div>
+
+      <div class="what">
+        <p>{{ v.description }}</p>
+        <span class="highlight"><i class="fa-solid fa-arrow-trend-up"></i> {{ v.highlight }}</span>
+      </div>
+
+      <div class="go" *ngIf="v.link">
+        <a [href]="v.link.href" target="_blank" rel="noopener" [attr.aria-label]="'Visit ' + v.link.label">
+          <span>{{ v.link.label }}</span>
+          <i class="fa-solid fa-arrow-up-right-from-square"></i>
+        </a>
+      </div>
+    </li>
+  </ul>
+</section>

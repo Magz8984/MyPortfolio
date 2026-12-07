@@ -1,0 +1,27 @@
+<section class="stack">
+  <div class="about-col">
+    <h3>What I build with</h3>
+    <ul class="list">
+      <li *ngFor="let row of stack">
+        <span class="mark"><img [src]="row.logo" [alt]="row.strong"></span>
+        <div>
+          <p class="row-title">{{ row.title }} <strong>{{ row.strong }}</strong></p>
+          <p class="row-sub">{{ row.sub }}</p>
+        </div>
+      </li>
+    </ul>
+  </div>
+
+  <div class="about-col">
+    <h3>Certifications</h3>
+    <ul class="list">
+      <li *ngFor="let row of certifications">
+        <span class="mark"><i [class]="row.icon"></i></span>
+        <div>
+          <p class="row-title">{{ row.title }} <strong>{{ row.strong }}</strong></p>
+          <p class="row-sub">{{ row.sub }}</p>
+        </div>
+      </li>
+    </ul>
+  </div>
+</section>

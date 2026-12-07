@@ -9,6 +9,10 @@ import { ContactsComponent } from './contacts/contacts.component';
 import { LandingComponent } from './landing/landing.component';
 import { ServicesComponent } from './services/services.component';
 import { FooterComponent } from './footer/footer.component';
+import { VenturesComponent } from './ventures/ventures.component';
+import { StackComponent } from './stack/stack.component';
+import { CompetenciesComponent } from './competencies/competencies.component';
+import { PressComponent } from './press/press.component';
 @NgModule({
   declarations: [
     AppComponent,
@@ -18,7 +22,11 @@ import { FooterComponent } from './footer/footer.component';
     ContactsComponent,
     LandingComponent,
     ServicesComponent,
-    FooterComponent
+    FooterComponent,
+    VenturesComponent,
+    StackComponent,
+    CompetenciesComponent,
+    PressComponent
   ],
   imports: [
     BrowserModule,

@@ -1,0 +1,16 @@
+<section class="press" id="press">
+  <h3>In the press</h3>
+
+  <ul class="cards">
+    <li *ngFor="let a of articles">
+      <a class="card" [href]="a.url" target="_blank" rel="noopener">
+        <span class="meta">
+          <span class="outlet">{{ a.outlet }}</span>
+          <span class="date">{{ a.date }}</span>
+        </span>
+        <span class="title">{{ a.title }}</span>
+        <span class="read">Read article <i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+      </a>
+    </li>
+  </ul>
+</section>

@@ -1,58 +1,26 @@
-<div class="container">
-    <div class="row no-gutters about-content">
-        <div class="col-lg-6 d-flex flex-column justify-content-center">
-          <img src="assets/collins.png" class="img-fluid" alt="Me" />
-        </div>
+<section class="about" id="about">
+  <div class="intro">
+    <h3>About</h3>
+    <div class="story">
+      <p class="lead">I'm a three-time founder with 10 years of experience building technology for the people who keep Africa's economy moving: merchants, riders, travel operators and patients.</p>
+      <p>I've founded three companies, spent more than five years as a CTO, and helped build M-TIBA at CarePay. Along the way, I've taken part in these programs:</p>
+      <ul class="program-logos">
+        <li *ngFor="let p of programLogos">
+          <img *ngIf="p.logo; else logoPlaceholder" [src]="p.logo" [alt]="p.name + ' logo'" [title]="p.name" [style.height.px]="p.height">
+          <ng-template #logoPlaceholder>
+            <span class="placeholder" role="img" [attr.aria-label]="p.name + ' logo (placeholder)'">Logo needed: {{ p.name }}</span>
+          </ng-template>
+        </li>
+      </ul>
+    </div>
+  </div>
 
-        <div
-          class="col-lg-6 d-flex flex-column justify-content-center">
-          <div class="section-title Rubik-Medium">
-            <h3>About Me.</h3>
-            <h5>Software Developer / Tech Entrepreneur / Writer</h5>
-            <p>
-             I am Collins Muthinja. A software developer, entrepreneur and writer interested in
-             design and development of products that help improve lives.
-            </p>
-
-            <div class="progress" style="height: 25px; margin-top: 20px">
-                <div class="progress-bar progress-wrapper" role="progressbar" style="width: 85%;" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100">
-                    <div class="progress-text">
-                        Mobile App Development
-                    </div>
-                    <div class="progress-percentage">
-                        85%
-                    </div>
-                </div>
-            </div>
-            <div class="progress" style="height: 25px; margin-top: 20px">
-                <div class="progress-bar progress-wrapper" role="progressbar" style="width: 75%;" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100">
-                    <div class="progress-text">
-                        Website Design
-                    </div>
-                    <div class="progress-percentage">
-                        75%
-                    </div>
-                </div>
-            </div>
-            <div class="progress" style="height: 25px; margin-top: 20px">
-                <div class="progress-bar progress-wrapper" role="progressbar" style="width: 90%;" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100">
-                    <div class="progress-text">
-                        Backend And Database Architecture
-                    </div>
-                    <div class="progress-percentage">
-                     90%
-                    </div>
-                </div>
-            </div>
-            <div class="buttons">
-                <a href="assets/resume/CollinsMuthinjaResume.pdf" class="btn cta-button" id="download" download>
-                    Download Resume
-                </a>
-                <button class="btn contact-me-button">
-                    Contact Me
-                </button>
-            </div>
-          </div>
-        </div>
-      </div>
-</div>
+  <h4 class="subhead">What I do</h4>
+  <div class="pillars">
+    <div class="pillar" *ngFor="let p of pillars">
+      <span class="icon"><i [class]="p.icon"></i></span>
+      <h5>{{ p.title }}</h5>
+      <p>{{ p.text }}</p>
+    </div>
+  </div>
+</section>

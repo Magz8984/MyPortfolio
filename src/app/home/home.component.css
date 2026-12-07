@@ -1,12 +1,10 @@
-.image{
-    width: 300px;
-    height:320px;
-    border-radius: 10px;
+.page {
+    max-width: 1120px;
+    margin: 40px auto;
+    background: var(--cream);
+    overflow: hidden;
 }
 
-.contacts{
-    margin:auto;
-    padding:10px;
-    box-shadow: 5px 5px 5px black;
-    width:80%
+@media (max-width: 1160px) {
+    .page { margin: 0; }
 }
