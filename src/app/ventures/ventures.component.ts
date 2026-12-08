@@ -30,7 +30,7 @@ export class VenturesComponent {
       name: 'Triply',
       logo: 'assets/ventures/triply.jpg',
       years: '2021 – 2026',
-      role: 'CTO',
+      role: 'Founder & CTO',
       description: 'The operating system for travel businesses in Africa.',
       highlight: 'Raised over $5.5M',
       link: { href: 'https://triply.co', label: 'triply.co' }
