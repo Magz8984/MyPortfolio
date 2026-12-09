@@ -6,10 +6,7 @@ import { AfterViewInit, Component, ElementRef, OnDestroy } from '@angular/core';
  * Logos live in src/assets/logos/, named by company. All logos are official
  * files from each company's own site, brand page or press kit.
  *
- * PLACEHOLDERS: an entry with `logo: null` renders a dashed "Logo needed"
- * tile. Drop the official file into src/assets/logos/ and set `logo` to:
- *   - Redis      -> assets/logos/redis.svg       (redis.io trademark/brand page)
- *   - Midjourney -> assets/logos/midjourney.svg  (midjourney.com)
+ * An entry with `logo: null` renders a dashed "Logo needed" tile.
  */
 
 interface Domain {
@@ -225,8 +222,6 @@ ul { list-style: none; margin: 0; padding: 0; }
   width: auto;
   max-width: 96px;
   object-fit: contain;
-  filter: grayscale(1) opacity(0.55);
-  transition: filter .25s ease;
 }
 .tile-mark i {
   font-size: 26px;
@@ -237,7 +232,6 @@ ul { list-style: none; margin: 0; padding: 0; }
 .tile-name { font-size: 13px; font-weight: 500; color: #374151; }
 
 .tile:hover { border-color: rgba(4, 120, 87, 0.25); }
-.tile:hover .tile-mark img { filter: none; }
 .tile:hover .tile-mark i { color: var(--c-accent); }
 
 /* Placeholders: clearly marked, swap for the official file */
@@ -317,7 +311,7 @@ export class CompetenciesComponent implements AfterViewInit, OnDestroy {
       label: 'Data',
       tools: [
         { name: 'Databases', icon: 'fa-solid fa-database' },
-        { name: 'Redis', logo: null } // PLACEHOLDER: add assets/logos/redis.svg
+        { name: 'Redis', logo: 'assets/logos/redis.svg' }
       ]
     },
     {
@@ -340,7 +334,7 @@ export class CompetenciesComponent implements AfterViewInit, OnDestroy {
       label: 'Creative AI',
       tools: [
         { name: 'ElevenLabs', logo: 'assets/logos/elevenlabs.svg' },
-        { name: 'Midjourney', logo: null }, // PLACEHOLDER: add assets/logos/midjourney.svg
+        { name: 'Midjourney', logo: 'assets/logos/midjourney.svg' },
         { name: 'Higgsfield', logo: 'assets/logos/higgsfield.png' }
       ]
     }
