@@ -10,7 +10,6 @@ import { LandingComponent } from './landing/landing.component';
 import { ServicesComponent } from './services/services.component';
 import { FooterComponent } from './footer/footer.component';
 import { VenturesComponent } from './ventures/ventures.component';
-import { StackComponent } from './stack/stack.component';
 import { CompetenciesComponent } from './competencies/competencies.component';
 import { PressComponent } from './press/press.component';
 @NgModule({
@@ -24,7 +23,6 @@ import { PressComponent } from './press/press.component';
     ServicesComponent,
     FooterComponent,
     VenturesComponent,
-    StackComponent,
     CompetenciesComponent,
     PressComponent
   ],
